@@ -4,8 +4,8 @@
   "description": "Chrome extension for scraping business data from Google Maps search results",
   "private": true,
   "scripts": {
-    "build": "node init && esbuild src/ui/popup.js src/ui/background.js src/scraper/content-script.js --bundle --platform=browser --outdir=dist --external:chrome",
-    "dev": "node init && npm run build -- --watch",
+    "build": "esbuild src/ui/popup.js src/ui/background.js src/scraper/content-script.js --bundle --platform=browser --outdir=dist --external:chrome",
+    "dev": "npm run build -- --watch",
     "test": "jest",
     "lint": "eslint src --ext .ts",
     "format": "prettier --write \"src/**/*.ts\"",
